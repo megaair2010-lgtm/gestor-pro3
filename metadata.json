@@ -1,0 +1,6 @@
+{
+  "name": "Gestor Pro - Gestão Financeira e Comercial",
+  "description": "Sistema avançado de gestão empresarial com previsão financeira, histórico de crédito, fechamento de caixa, desempenho de equipe, central de alertas e leitor de código de barras.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
